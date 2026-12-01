@@ -1,0 +1,11 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002-core-tables
+      author: reviva
+      comment: Create initial ReViva core business tables
+      changes:
+        - sqlFile:
+            path: 001-create-core-tables.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+            stripComments: true

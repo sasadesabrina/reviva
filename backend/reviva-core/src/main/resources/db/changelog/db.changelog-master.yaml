@@ -1,0 +1,12 @@
+databaseChangeLog:
+  - changeSet:
+      id: 001-initial-schema
+      author: reviva
+      comment: Initial schema for ReViva
+      changes:
+        - sql:
+            sql: SELECT 1 FROM DUAL
+
+  - include:
+      file: db.changelog-002-core-tables.yaml
+      relativeToChangelogFile: true
